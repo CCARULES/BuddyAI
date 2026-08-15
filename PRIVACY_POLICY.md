@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Bot name:** [Your Bot's Name]
-**Effective date:** [Date]
-**Contact:** [Your email or Discord username]
+**Bot name:** Buddy AI
+**Effective date:** 8/15/2026
+**Contact:** lac1ngs
 
 This policy describes what data [Bot Name] ("the Bot") collects, how it's used, and how it's stored. The Bot is operated by [Your Name] ("we"/"the operator").
 
@@ -50,7 +50,4 @@ This policy may be updated as the Bot's functionality changes. Continued use of 
 
 ## 8. Contact
 
-Questions about this policy: [Your email or Discord username]
-
----
-*This document is a general template, not legal advice. Consider having it reviewed if the Bot is used publicly or at scale.*
+Questions about this policy: lac1ngs
