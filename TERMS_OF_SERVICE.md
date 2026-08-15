@@ -1,14 +1,14 @@
 # Terms of Service
 
-**Bot name:** [Your Bot's Name]
-**Effective date:** [Date]
-**Contact:** [Your email or Discord username]
+**Bot name:** Buddy
+**Effective date:** 8/15/2026
+**Contact:** lac1ngs
 
-By using [Bot Name] ("the Bot") in a Discord server, you agree to these terms.
+By using buddy ("the Bot") in a Discord server, you agree to these terms.
 
 ## 1. Description of Service
 
-The Bot is a personal project that can, depending on configuration: read and reply to messages in designated channels, summarize recent activity, control music playback, and perform other automated actions on behalf of its operator, [Your Name].
+The Bot is a personal project that can, depending on configuration: read and reply to messages in designated channels, summarize recent activity, control music playback, and perform other automated actions on behalf of its operator, lac1ngs.
 
 ## 2. No Warranty
 
@@ -44,7 +44,7 @@ These terms may be updated as the Bot changes. Continued use after changes const
 
 ## 9. Contact
 
-Questions about these terms: [Your email or Discord username]
+Questions about these terms: lac1ngs
 
 ---
 *This document is a general template, not legal advice. Consider having it reviewed if the Bot is used publicly or at scale.*
